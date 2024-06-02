@@ -7,9 +7,9 @@
 * [FAQ](https://github.com/AdrianCassar/xenia-canary/wiki/FAQ)
 
 ## Netplay Builds
-* [Netplay Releases](https://github.com/AdrianCassar/xenia-canary/releases)
-* [Netplay Github Actions](https://github.com/AdrianCassar/xenia-canary/actions?query=actor%3AAdrianCassar+branch%3Anetplay_canary_experimental)
-* [Netplay Mousehook](https://github.com/marinesciencedude/xenia-canary-mousehook/releases?q=Netplay)
+* [Releases](https://github.com/AdrianCassar/xenia-canary/releases)
+* [Github Actions](https://github.com/AdrianCassar/xenia-canary/actions?query=actor%3AAdrianCassar+branch%3Anetplay_canary_experimental)
+* [Mousehook](https://github.com/marinesciencedude/xenia-canary-mousehook/releases?q=Netplay)
 
 ## REST API
 * [Xenia WebServices](https://github.com/AdrianCassar/Xenia-WebServices)
