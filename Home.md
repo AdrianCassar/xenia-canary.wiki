@@ -8,7 +8,15 @@
 
 ### Welcome to the Xenia Canary netplay wiki!
 
+Current online sessions are displayed at [https://xenia-netplay-2a0298c0e3f4.herokuapp.com/](https://xenia-netplay-2a0298c0e3f4.herokuapp.com/).
+
+## General
 * [Netplay Compatibility](https://github.com/AdrianCassar/xenia-canary/wiki/Netplay-Compatibility)
 * [Config Setup](https://github.com/AdrianCassar/xenia-canary/wiki/Config-Setup)
-* [FAQ](https://github.com/AdrianCassar/xenia-canary/wiki/FAQ)
 * [Linux Notes](https://github.com/AdrianCassar/xenia-canary/wiki/Linux-Notes)
+* [FAQ](https://github.com/AdrianCassar/xenia-canary/wiki/FAQ)
+
+## Netplay Builds
+* [Netplay Releases](https://github.com/AdrianCassar/xenia-canary/releases)
+* [Netplay Github Actions](https://github.com/AdrianCassar/xenia-canary/actions?query=actor%3AAdrianCassar+branch%3Anetplay_canary_experimental)
+* [Netplay Mousehook](https://github.com/marinesciencedude/xenia-canary-mousehook/releases?q=Netplay)
