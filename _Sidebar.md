@@ -1,6 +1,7 @@
 ## General
 * [Netplay Compatibility](https://github.com/AdrianCassar/xenia-canary/wiki/Netplay-Compatibility)
 * [Config Setup](https://github.com/AdrianCassar/xenia-canary/wiki/Config-Setup)
+* [Testing Procedure](https://github.com/AdrianCassar/xenia-canary/wiki/Testing-Procedure)
 * [Linux Notes](https://github.com/AdrianCassar/xenia-canary/wiki/Linux-Notes)
 * [FAQ](https://github.com/AdrianCassar/xenia-canary/wiki/FAQ)
 
