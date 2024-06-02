@@ -2,5 +2,6 @@
 * [Config Setup](https://github.com/AdrianCassar/xenia-canary/wiki/Config-Setup)
 * [FAQ](https://github.com/AdrianCassar/xenia-canary/wiki/FAQ)
 * [Linux Notes](https://github.com/AdrianCassar/xenia-canary/wiki/Linux-Notes)
+* [Netplay Mousehook](https://github.com/marinesciencedude/xenia-canary-mousehook/releases?q=Netplay)
 * [Netplay Releases](https://github.com/AdrianCassar/xenia-canary/releases)
 * [Netplay Github Actions](https://github.com/AdrianCassar/xenia-canary/actions?query=actor%3AAdrianCassar+branch%3Anetplay_canary_experimental)
