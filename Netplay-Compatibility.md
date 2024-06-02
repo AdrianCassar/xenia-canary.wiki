@@ -1,5 +1,3 @@
-# Netplay Compatibility
-
 <div align="center">
 
 ## Stats
