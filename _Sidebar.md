@@ -1,3 +1,5 @@
+[Home](https://github.com/AdrianCassar/xenia-canary/wiki)
+
 ## General
 * [Netplay Compatibility](https://github.com/AdrianCassar/xenia-canary/wiki/Netplay-Compatibility)
 * [Config Setup](https://github.com/AdrianCassar/xenia-canary/wiki/Config-Setup)
