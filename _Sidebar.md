@@ -11,6 +11,5 @@
 * [Netplay Github Actions](https://github.com/AdrianCassar/xenia-canary/actions?query=actor%3AAdrianCassar+branch%3Anetplay_canary_experimental)
 * [Netplay Mousehook](https://github.com/marinesciencedude/xenia-canary-mousehook/releases?q=Netplay)
 
----
-
-## [Xenia WebServices](https://github.com/AdrianCassar/Xenia-WebServices)
+## REST API
+* [Xenia WebServices](https://github.com/AdrianCassar/Xenia-WebServices)
