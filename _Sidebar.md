@@ -13,4 +13,4 @@
 * [Mousehook](https://github.com/marinesciencedude/xenia-canary-mousehook/releases?q=Netplay)
 
 ## REST API
-* [Xenia WebServices](https://github.com/AdrianCassar/Xenia-WebServices)
+* [Xenia Web Services](https://github.com/AdrianCassar/Xenia-WebServices)
