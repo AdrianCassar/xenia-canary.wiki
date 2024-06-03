@@ -24,3 +24,7 @@ Is XLink Kai supported?
 Is there a netplay mousehook build?
 
 - Yes, download it from [Netplay Mousehook](https://github.com/marinesciencedude/xenia-canary-mousehook/releases?q=Netplay).
+
+What is the passthru build used for?
+
+- This build supports raw keyboard input for the game to receive. This is typically used for games which have a developer console such as Saints Row or a debug build of a game.
