@@ -8,7 +8,11 @@
 
 ### Welcome to the Xenia Canary netplay wiki!
 
+To get started with netplay checkout [Config Setup](https://github.com/AdrianCassar/xenia-canary/wiki/Config-Setup).
+
 Current online sessions are displayed at [https://xenia-netplay-2a0298c0e3f4.herokuapp.com/](https://xenia-netplay-2a0298c0e3f4.herokuapp.com/).
+
+---
 
 ## General
 * [Netplay Compatibility](https://github.com/AdrianCassar/xenia-canary/wiki/Netplay-Compatibility)
