@@ -20,7 +20,7 @@ UPnP is disabled by default for security reasons, you must enable it to host ses
 upnp = true
 ```
 
-## Gamtertag
+## Gamertag
 
 Default gamertags are generated you can change your gamertag like this.
 ```toml
