@@ -1,3 +1,7 @@
+<p align="center">
+        <img alt="Network Diagram" src="https://signal.avg.com/hs-fs/hubfs/Blog_Content/Avg/Signal/AVG%20Signal%20Images/what_is_upnp_and_is_it_safe_signal/UPnP-01.png?width=500&name=UPnP-01.png" />
+</p>
+
 ## What is Port Forwarding?
 Video: [What The Heck Is Port Forwarding?](https://www.youtube.com/watch?v=WOZQppVNGvA)
 
@@ -14,7 +18,7 @@ Video: [What The Heck Is Port Forwarding?](https://www.youtube.com/watch?v=WOZQp
 
 ---
 
-**Common Xbox Ports:**
+**Common Xbox 360 Ports:**
 * 1000
 * 1001
 * 1002
