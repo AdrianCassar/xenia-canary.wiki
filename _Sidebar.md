@@ -4,6 +4,7 @@
 * [Netplay Compatibility](https://github.com/AdrianCassar/xenia-canary/wiki/Netplay-Compatibility)
 * [Testing Procedure](https://github.com/AdrianCassar/xenia-canary/wiki/Testing-Procedure)
 * [Config Setup](https://github.com/AdrianCassar/xenia-canary/wiki/Config-Setup)
+* [UPnP & Port Forwarding](https://github.com/AdrianCassar/xenia-canary/wiki/UPnP-&-Port-Forwarding)
 * [Linux Notes](https://github.com/AdrianCassar/xenia-canary/wiki/Linux-Notes)
 * [FAQ](https://github.com/AdrianCassar/xenia-canary/wiki/FAQ)
 
