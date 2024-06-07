@@ -7,3 +7,4 @@ When a game is working in this environment it's classified as locally working. Y
 1. Use a separate PC or VM that supports [GPU passthrough](https://www.virtualizor.com/docs/professional-features/gpu-passthrough/) such as [Hyper-V](https://techcommunity.microsoft.com/t5/educator-developer-blog/step-by-step-enabling-hyper-v-for-use-on-windows-11/ba-p/3745905).
 2. Host [Xenia Web Services](https://github.com/AdrianCassar/Xenia-WebServices) locally.
 3. Setup [Radmin VPN](https://www.radmin-vpn.com/) between the PC or VM.
+4. (Optional) Disable virtual ethernet adapters that may interfere with systemlink broadcasting.
