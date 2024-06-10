@@ -18,6 +18,7 @@ Current online sessions are displayed at [https://xenia-netplay-2a0298c0e3f4.her
 * [Netplay Compatibility](https://github.com/AdrianCassar/xenia-canary/wiki/Netplay-Compatibility)
 * [Testing Procedure](https://github.com/AdrianCassar/xenia-canary/wiki/Testing-Procedure)
 * [Config Setup](https://github.com/AdrianCassar/xenia-canary/wiki/Config-Setup)
+* [UPnP & Port Forwarding](https://github.com/AdrianCassar/xenia-canary/wiki/UPnP-&-Port-Forwarding)
 * [Linux Notes](https://github.com/AdrianCassar/xenia-canary/wiki/Linux-Notes)
 * [FAQ](https://github.com/AdrianCassar/xenia-canary/wiki/FAQ)
 
@@ -25,6 +26,10 @@ Current online sessions are displayed at [https://xenia-netplay-2a0298c0e3f4.her
 * [Releases](https://github.com/AdrianCassar/xenia-canary/releases)
 * [Github Actions](https://github.com/AdrianCassar/xenia-canary/actions?query=actor%3AAdrianCassar+branch%3Anetplay_canary_experimental)
 * [Mousehook](https://github.com/marinesciencedude/xenia-canary-mousehook/releases?q=Netplay)
+
+## Xenia Issue Trackers
+* [Xenia](https://github.com/xenia-canary/game-compatibility/issues)
+* [Xenia Canary](https://github.com/xenia-project/game-compatibility/issues)
 
 ## REST API
 * [Xenia Web Services](https://github.com/AdrianCassar/Xenia-WebServices)
