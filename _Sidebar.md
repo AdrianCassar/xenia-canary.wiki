@@ -19,3 +19,4 @@
 
 ## REST API
 * [Xenia Web Services](https://github.com/AdrianCassar/Xenia-WebServices)
+* [Netplay Patches](https://github.com/AdrianCassar/Xenia-WebServices/tree/main/patches)
