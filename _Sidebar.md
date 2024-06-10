@@ -15,3 +15,7 @@
 
 ## REST API
 * [Xenia Web Services](https://github.com/AdrianCassar/Xenia-WebServices)
+
+## Xenia Issue Trackers
+* [Xenia](https://github.com/xenia-canary/game-compatibility/issues)
+* [Xenia Canary](https://github.com/xenia-project/game-compatibility/issues)
