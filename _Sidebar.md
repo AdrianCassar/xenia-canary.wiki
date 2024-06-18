@@ -10,7 +10,7 @@
 * [FAQ](https://github.com/AdrianCassar/xenia-canary/wiki/FAQ)
 
 ## Netplay Builds
-* [Releases](https://github.com/AdrianCassar/xenia-canary/releases)
+* [Stable Releases](https://github.com/AdrianCassar/xenia-canary/releases)
 * [Github Actions](https://github.com/AdrianCassar/xenia-canary/actions?query=actor%3AAdrianCassar+branch%3Anetplay_canary_experimental)
 * [Mousehook](https://github.com/marinesciencedude/xenia-canary-mousehook/releases?q=Netplay)
 
