@@ -1,6 +1,6 @@
 Where can I download Xenia Canary netplay?
 
-- You can download the very latest build from [GitHub Actions](https://github.com/AdrianCassar/xenia-canary/actions?query=is%3Asuccess+event%3Apush+actor%3AAdrianCassar+branch%3Anetplay_canary_experimental) or stable builds from [releases](https://github.com/AdrianCassar/xenia-canary/releases).
+- You can download latest stable at [releases](https://github.com/AdrianCassar/xenia-canary/releases).
 
 Is UPnP Supported?
 - Yes, UPnP is supported it must be enabled in the config to host sessions.
