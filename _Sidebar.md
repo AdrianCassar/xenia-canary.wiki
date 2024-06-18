@@ -6,7 +6,6 @@
 * [Config Setup](https://github.com/AdrianCassar/xenia-canary/wiki/Config-Setup)
 * [Systemlink](https://github.com/AdrianCassar/xenia-canary/wiki/Systemlink)
 * [UPnP & Port Forwarding](https://github.com/AdrianCassar/xenia-canary/wiki/UPnP-&-Port-Forwarding)
-* [Netplay Patches](https://github.com/AdrianCassar/Xenia-WebServices/tree/main/patches)
 * [Linux Notes](https://github.com/AdrianCassar/xenia-canary/wiki/Linux-Notes)
 * [FAQ](https://github.com/AdrianCassar/xenia-canary/wiki/FAQ)
 
@@ -22,3 +21,4 @@
 
 ## REST API
 * [Xenia Web Services](https://github.com/AdrianCassar/Xenia-WebServices)
+* [Netplay Patches](https://github.com/AdrianCassar/Xenia-WebServices/tree/main/patches)
