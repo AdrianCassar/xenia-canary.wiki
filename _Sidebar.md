@@ -15,8 +15,8 @@
 * [Mousehook](https://github.com/marinesciencedude/xenia-canary-mousehook/releases?q=Netplay)
 
 ## Xenia Issue Trackers
-* [Xenia](https://github.com/xenia-canary/game-compatibility/issues)
-* [Xenia Canary](https://github.com/xenia-project/game-compatibility/issues)
+* [Xenia](https://github.com/xenia-project/game-compatibility/issues)
+* [Xenia Canary](https://github.com/xenia-canary/game-compatibility/issues)
 * [Xenia Game Settings](https://github.com/A1eNaz/Xenia-Game-Settings#games-list)
 
 ## REST API
