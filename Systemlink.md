@@ -2,6 +2,8 @@
 
 Systemlink is still work in progress, however several games are working see [Netplay Compatibility](https://github.com/AdrianCassar/xenia-canary/wiki/Netplay-Compatibility).
 
+A list of xbox 360 games that support systemlink can be found here [Teamxlink](https://teamxlink.co.uk/wiki/Supported_Games#Microsoft_Xbox_360).
+
 ---
 
 ## FAQ
