@@ -2,7 +2,9 @@
 
 Systemlink is still work in progress, however several games are working see [Netplay Compatibility](https://github.com/AdrianCassar/xenia-canary/wiki/Netplay-Compatibility).
 
-A list of xbox 360 games that support systemlink can be found here [Teamxlink](https://teamxlink.co.uk/wiki/Supported_Games#Microsoft_Xbox_360).
+A list of Xbox 360 games that support systemlink can be found here [Teamxlink](https://teamxlink.co.uk/wiki/Supported_Games#Microsoft_Xbox_360).
+
+Retail Xbox 360 systemlink have a [ping limit of 30s](https://teamxlink.co.uk/wiki/Xbox_360_game_ping_limit) therefore a higher ping may result in undefined behavior.
 
 ---
 
