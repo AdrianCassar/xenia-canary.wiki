@@ -394,13 +394,12 @@ A list of game configurations can be found [here](https://github.com/A1eNaz/Xeni
 
 Xbox Live for these games currently do not work.
 
-| Game                | Description                                                                                                                                              |
-|---------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Chromehounds        | Requires a file from a dedicated Xbox Live server.                                                                                                       |
-| Forza Motorsport 4  | Connects online but cannot play with others.                                                                                                             |
-| Grand Theft Auto IV | Connects online but cannot play with others.                                                                                                             |
-| Minecraft           | Requires friend lists for invites and overlapped [sendto](https://learn.microsoft.com/en-us/windows/win32/api/winsock/nf-winsock-sendto) implementation. |
-| Red Dead Redemption | Connects online but cannot play with others on Xbox Live.                                                                                                |
+| Game               | Description                                                                                                                                              |
+|--------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Chromehounds       | Requires a file from a dedicated Xbox Live server.                                                                                                       |
+| Forza Motorsport 4 | Connects online but cannot play with others.                                                                                                             |
+| Minecraft          | Requires friend lists for invites and overlapped [sendto](https://learn.microsoft.com/en-us/windows/win32/api/winsock/nf-winsock-sendto) implementation. |
+| Skate 3            | Requires a server.                                                                                                                                       |
 
 ---
 
