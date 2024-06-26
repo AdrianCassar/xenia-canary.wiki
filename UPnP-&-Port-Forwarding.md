@@ -2,6 +2,23 @@
         <img alt="Network Diagram" src="https://signal.avg.com/hs-fs/hubfs/Blog_Content/Avg/Signal/AVG%20Signal%20Images/what_is_upnp_and_is_it_safe_signal/UPnP-01.png?width=500&name=UPnP-01.png" />
 </p>
 
+## Enabling UPnP
+
+UPnP is disabled by default for security reasons, you must enable it to host sessions. If you're locally hosting the server for systemlink or LAN UPnP is not required.
+```toml
+upnp = true
+```
+
+## Checking if UPnP is working
+
+Go to `Netplay->Status`.
+
+**0** is the UPnP error code this means UPnP is working. If a different error code is displayed check the [error code summary](https://upnp.org/specs/gw/UPnP-gw-WANIPConnection-v2-Service.pdf#page=62) to understand what's causing it to fail.
+
+![image](https://github.com/AdrianCassar/xenia-canary/assets/78108584/725c75ac-1dcc-47ba-82a1-ad617c697995)
+
+
+
 ## What is Port Forwarding?
 Video: [What The Heck Is Port Forwarding?](https://www.youtube.com/watch?v=WOZQppVNGvA)
 
