@@ -14,7 +14,7 @@ Retail Xbox 360 systemlink have a [ping limit of 30s](https://teamxlink.co.uk/wi
 
 Xbox Live requires a server to operate, therefore games that use systemlink over Xbox Live will need a server too.
 
-If you want to use a public server for systemlink over Xbox Live then obviously you must [port forward](https://github.com/AdrianCassar/xenia-canary/wiki/UPnP-&-Port-Forwarding).
+If you want to use a public server for systemlink over Xbox Live then obviously you must [port forward](https://github.com/AdrianCassar/xenia-canary/wiki/UPnP-&-Port-Forwarding) and use a VPN for session discovery.
 
 - **LAN Systemlink** (Completely offline)
 
