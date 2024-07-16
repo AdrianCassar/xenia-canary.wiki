@@ -17,7 +17,7 @@
 This compatibility list contains games that are working in some form of netplay/xbox live/systemlink. These games may not be fully functional.\
 A game is added when two or more players can connect to each other and enter in-game together.
 
-A list of game configurations can be found [here](https://github.com/A1eNaz/Xenia-Game-Settings).
+A list of game configurations can be found [here](https://github.com/A1eNaz/Xenia-Game-Settings/wiki).
 
 It's important to note not all games regions, editions, DLCs and versions are compatible with each other over Xbox Live or Systemlink. To ensure connection to a session is successful ensure the **Media ID** and **version** match on the website. However, some games are compatible out of the box, others require installing title updates or comparability packs.
 
