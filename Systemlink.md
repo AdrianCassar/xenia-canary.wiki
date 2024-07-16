@@ -26,7 +26,7 @@ Systemlink games that have been tested and confirmed working without a server wi
 
 ## Getting Started
 
-If you want systemlink over the Internet you one of the following VPNs.
+If you want systemlink over the Internet you can use one of the following VPNs.
 
 Virtual Network Software:
 * [Radmin VPN](https://www.radmin-vpn.com/)
