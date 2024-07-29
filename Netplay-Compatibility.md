@@ -2,13 +2,15 @@
 
 ## Stats
 
-| Working Public | Tested Locally | Only Local | Systemlink |
-|:--------------:|:--------------:|:----------:|:----------:|
-|      150       |      178       |     17     |    114     |
+| Status | Working Public | Tested Locally | Only Local | Systemlink |
+|:------:|:--------------:|:--------------:|:----------:|:----------:|
+|   ✅    |      145       |      182       |     17     |    112     |
+|   ⚠️    |       5        |       0        |     0      |     2      |
+|   ❌    |       0        |       0        |     0      |     10     |
 
 | Total Working |
 |:-------------:|
-|      391      |
+|      384      |
 
 </div>
 
