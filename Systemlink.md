@@ -35,7 +35,7 @@ Virtual Network Software:
 
 ---
 
-## Discovering systemlink sessions with VPN
+## Discovering systemlink sessions
 
 Systemlink sessions are only discoverable on the same LAN network as host because the session will be broadcasted to each device.
 
