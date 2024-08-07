@@ -10,15 +10,15 @@ Retail Xbox 360 systemlink have a [ping limit of 30s](https://teamxlink.co.uk/wi
 
 ## Types of Systemlink
 
-- **Systemlink over Xbox Live**
+- **Systemlink via Server**
 
-Xbox Live requires a server to operate, therefore games that use systemlink over Xbox Live will need a server too.
+Due to the current implementation some parts of net-code is inaccurate and incomplete, this unfortunately causes some games on systemlink to become server dependent. This issue will hopefully be fixed in the future given more time to accurately implement these core net-code functions properly.
 
-If you want to use a public server for systemlink over Xbox Live then obviously you must [port forward](https://github.com/AdrianCassar/xenia-canary/wiki/UPnP-&-Port-Forwarding) and use a VPN for session discovery.
+You can connect a private or public server with these games and use LAN/VPN for session discovery.
 
 - **LAN Systemlink** (Completely offline)
 
-Games that do not use systemlink over Xbox Live are fully operational offline, therefore is a lot easier to setup.
+Games that are not dependent on a server are fully operational offline, therefore are easier to setup and should work out of the box on LAN.
 
 Systemlink games that have been tested and confirmed working without a server will be noted in the netplay compatibility page.
 
@@ -39,7 +39,7 @@ Virtual Network Software:
 
 Systemlink sessions are only discoverable on the same LAN network as host because the session will be broadcasted to each device.
 
-Once you are connected to the same LAN network as host, all players you must change the **Network Interface** to that of the VPN. If you're not using the same network interface you will fail to join the systemlink session.
+Once you are connected to the same LAN network as host, all players must change the **Network Interface** to that of the VPN. If you're not using the same network interface you will fail to join the systemlink session.
 
 If you're not using a VPN then ensure the network interface is that of the router such as Ethernet or WIFI.
 
