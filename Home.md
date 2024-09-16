@@ -31,7 +31,7 @@ Current online sessions are displayed at [https://xenia-netplay-2a0298c0e3f4.her
 ## Xenia Issue Trackers
 * [Xenia](https://github.com/xenia-project/game-compatibility/issues)
 * [Xenia Canary](https://github.com/xenia-canary/game-compatibility/issues)
-* [Xenia Game Settings](https://github.com/A1eNaz/Xenia-Game-Settings#games-list)
+* [Xenia Game Settings](https://github.com/A1eNaz/Xenia-Game-Settings/wiki)
 
 ## REST API
 * [Xenia Web Services](https://github.com/AdrianCassar/Xenia-WebServices)
