@@ -457,7 +457,7 @@ It's important to note not all games regions, editions, DLCs and versions are co
 ---
 
 **Working Public**
-- These games are confirmed working on public servers and should to work on local.
+- These games are confirmed working on public servers.
 
 **Locally Tested**
 - These games are confirmed working on a local server. However, they need testing on a public server.
@@ -468,7 +468,6 @@ It's important to note not all games regions, editions, DLCs and versions are co
 
 **Systemlink**
 - These games are confirmed working Systemlink.
-- The majority of these were tested with [Radmin VPN](https://www.radmin-vpn.com/) instead of a real LAN environment.
 
 ---
 
@@ -480,7 +479,7 @@ Xbox Live for these games currently do not work.
 |--------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Chromehounds       | Requires a file from a dedicated Xbox Live server.                                                                                                       |
 | Forza Motorsport 4 | Connects online but cannot play with others.                                                                                                             |
-| Minecraft          | Requires friend lists for invites and overlapped [sendto](https://learn.microsoft.com/en-us/windows/win32/api/winsock/nf-winsock-sendto) implementation. |
+| Minecraft          | Requires overlapped [WSASendTo](https://learn.microsoft.com/en-us/windows/win32/api/winsock2/nf-winsock2-wsasendto) implementation.                      |
 | Skate 3            | Requires a server.                                                                                                                                       |
 
 ---
