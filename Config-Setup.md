@@ -30,6 +30,14 @@ This setting stores the history of used `api_address` where each server is separ
 api_list = "https://xenia-netplay-2a0298c0e3f4.herokuapp.com/, 192.168.0.1:36000/"
 ```
 
+## Friends List
+
+This setting stores a list of friend XUIDs. If the XUID is in use you can discover and join friend sessions if the game supports it.
+
+```toml
+friends_xuids = "0009XXXXXXXXXXXX, 0009XXXXXXXXXXXX"
+```
+
 # User
 
 ## Gamertag
