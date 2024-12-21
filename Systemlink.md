@@ -43,6 +43,12 @@ Once you are connected to the same LAN network as host, all players must change 
 
 If you're not using a VPN then ensure the network interface is that of the router such as Ethernet or WIFI.
 
+## **Netplay->Network Mode->LAN/Systemlink** (Optional)
+
+Systemlink network mode may improve stability for some games.
+
+![image](https://github.com/user-attachments/assets/3b3576bb-4bb5-4a2c-a14c-743dca80d3c2)
+
 ## **Netplay->Status**
 
 Check the current selected network interface in netplay status.
