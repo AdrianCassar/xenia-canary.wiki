@@ -9,9 +9,9 @@ When a game is working in this environment it's classified as locally working. Y
 ## PCs on LAN
 1. Both PCs are connected on the same LAN network.
 2. Check the PCs can communicate with each other using `ping <ip>` in the Windows terminal.
-3. Setup [Xenia Web Services](https://github.com/AdrianCassar/Xenia-WebServices).
+3. Setup [Xenia Web Services](https://github.com/AdrianCassar/Xenia-WebServices?tab=readme-ov-file#xenia-web-services).
 4. Ensure both PCs are using the same network interface in `Netplay->Status`, this is important for systemlink.
-5. (Optional) Install tunneling software on the host and VM such as [Radmin VPN](https://www.radmin-vpn.com/).
+5. (Optional) Install tunneling software both PCs such as [Radmin VPN](https://www.radmin-vpn.com/).
 
 ---
 
