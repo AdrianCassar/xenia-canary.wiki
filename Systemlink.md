@@ -47,7 +47,7 @@ If you're not using a VPN then ensure the network interface is that of the route
 
 Check the current selected network interface in netplay status.
 
-![image](https://github.com/AdrianCassar/xenia-canary/assets/78108584/b0caa5c9-979e-4544-bbf3-0f8138236a4a)
+![image](https://github.com/user-attachments/assets/3cccfdd8-37a0-40b2-b4e9-554bc02c5e6b)
 
 The default network interface will need to be changed to the VPN.
 
@@ -61,4 +61,4 @@ Note you can only change the network interface while a game is not running.
 
 Check the netplay status once again and you should see the network interface has changed.
 
-![image](https://github.com/AdrianCassar/xenia-canary/assets/78108584/2bd184f1-a5ae-4f63-bad2-cd73cc16a465)
+![image](https://github.com/user-attachments/assets/d6911b65-3aca-4672-a7a1-a96af89bf976)
