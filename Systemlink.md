@@ -55,7 +55,7 @@ The default network interface will need to be changed to the VPN.
 
 Note you can only change the network interface while a game is not running.
 
-![image](https://github.com/AdrianCassar/xenia-canary/assets/78108584/5a2150ca-1dbd-42f3-ab87-e18e375444c7)
+![image](https://github.com/user-attachments/assets/c9d2277f-2cce-4278-a6ed-bf01e1de3d45)
 
 ## **Netplay->Status**
 
