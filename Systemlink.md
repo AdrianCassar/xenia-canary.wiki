@@ -47,7 +47,7 @@ If you're not using a VPN then ensure the network interface is that of the route
 
 Systemlink network mode may improve stability for some games.
 
-![image](https://github.com/user-attachments/assets/3b3576bb-4bb5-4a2c-a14c-743dca80d3c2)
+![image](https://github.com/user-attachments/assets/b2f1f0fe-c47d-4c19-9249-5d109cad76b4)
 
 ## **Netplay->Status**
 
@@ -61,7 +61,7 @@ The default network interface will need to be changed to the VPN.
 
 Note you can only change the network interface while a game is not running.
 
-![image](https://github.com/user-attachments/assets/c9d2277f-2cce-4278-a6ed-bf01e1de3d45)
+![image](https://github.com/user-attachments/assets/2c375672-31a8-444d-a68a-e70a6431efd3)
 
 ## **Netplay->Status**
 
