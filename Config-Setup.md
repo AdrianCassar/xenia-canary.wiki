@@ -1,6 +1,6 @@
 To connect to a **Xenia Web Server** you can either [privately host](https://github.com/AdrianCassar/Xenia-WebServices#xenia-web-services) it yourself locally or connect to a public server.
 
-This [video guide](https://www.youtube.com/watch?v=NnjGLTQig3U) illustrates how to setup the config.
+This [video guide](https://www.youtube.com/watch?v=Un4sNZL2mOw) illustrates how to setup the config.
 
 ---
 
