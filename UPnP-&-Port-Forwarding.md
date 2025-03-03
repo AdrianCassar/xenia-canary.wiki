@@ -35,6 +35,17 @@ Video: [What The Heck Is Port Forwarding?](https://www.youtube.com/watch?v=WOZQp
 
 ---
 
+## MiniUPnPc return codes :
+
+* `UPNPCOMMAND_SUCCESS` **(0)**
+* `UPNPCOMMAND_UNKNOWN_ERROR` **(-1)**
+* `UPNPCOMMAND_INVALID_ARGS` **(-2)**
+* `UPNPCOMMAND_HTTP_ERROR` **(-3)**
+* `UPNPCOMMAND_INVALID_RESPONSE` **(-4)**
+* `UPNPCOMMAND_MEM_ALLOC_ERROR` **(-5)**
+
+---
+
 **Common Xbox 360 Ports:**
 * 1000
 * 1001
