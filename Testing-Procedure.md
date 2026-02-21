@@ -17,6 +17,8 @@ When a game is working in this environment it's classified as locally working. Y
 
 ## VM (Virtual Machine)
 
+**[Hyper-V Requirements](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/host-hardware-requirements)**
+
 1. Use a VM that supports [GPU passthrough](https://www.virtualizor.com/docs/professional-features/gpu-passthrough/) such as [Hyper-V](https://techcommunity.microsoft.com/t5/educator-developer-blog/step-by-step-enabling-hyper-v-for-use-on-windows-11/ba-p/3745905).
 2. Install tunneling software on the host and VM such as [Radmin VPN](https://www.radmin-vpn.com/), so they can communicate on the same network with different IPs.
 3. Setup [Xenia Web Services](https://github.com/AdrianCassar/Xenia-WebServices).
