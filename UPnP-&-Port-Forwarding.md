@@ -6,7 +6,7 @@
 
 UPnP is disabled by default for security reasons, you must enable it to host sessions. If you're locally hosting the server for Systemlink or LAN UPnP is not required.
 
-Go to `Netplay->Manager->UPnP and Ports`
+Navigate to `Netplay->Manager->UPnP and Ports`
 
 1. Select Enable UPnP
 2. Create a lobby or try joining a lobby
