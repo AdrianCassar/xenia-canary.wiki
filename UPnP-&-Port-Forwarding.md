@@ -4,20 +4,17 @@
 
 ## Enabling UPnP
 
-UPnP is disabled by default for security reasons, you must enable it to host sessions. If you're locally hosting the server for systemlink or LAN UPnP is not required.
-```toml
-upnp = true
-```
+UPnP is disabled by default for security reasons, you must enable it to host sessions. If you're locally hosting the server for Systemlink or LAN UPnP is not required.
 
-## Checking if UPnP is working
+Go to `Netplay->Manager->UPnP and Ports`
 
-Go to `Netplay->Status`.
+1. Select Enable UPnP
+2. Create a lobby or try joining a lobby
+3. Check if the ports opened successfully
 
-**0** is the UPnP error code this means UPnP is working. If a different error code is displayed check the [error code summary](https://upnp.org/specs/gw/UPnP-gw-WANIPConnection-v2-Service.pdf#page=62) to understand what's causing it to fail.
+If all ports are opened successfully then UPnP is working.
 
-![image](https://github.com/AdrianCassar/xenia-canary/assets/78108584/725c75ac-1dcc-47ba-82a1-ad617c697995)
-
-
+<img width="877" height="608" alt="image" src="https://github.com/user-attachments/assets/add3ce4b-88af-4c98-b968-52c79fe4e783" />
 
 ## What is Port Forwarding?
 Video: [What The Heck Is Port Forwarding?](https://www.youtube.com/watch?v=WOZQppVNGvA)
