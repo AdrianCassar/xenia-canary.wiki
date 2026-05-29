@@ -19,7 +19,7 @@ Can I use multiple PCs on the same network?
 
 Is XLink Kai supported?
 
-- XLink Kai has limited support. There is a config option `xlink_kai_systemlink_hack` that should work with XLink Kai interface however it's known to break games.
+- XLink Kai has limited support. You must enable `bind_interface` while the interface is set to XLink Kai.
 
 Is there a netplay mousehook build?
 
