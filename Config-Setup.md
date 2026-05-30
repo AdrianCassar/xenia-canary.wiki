@@ -8,7 +8,7 @@ Navigate to `Netplay->Settings` to configure netplay settings.
 
 ## Friends List
 
-Xbox 360 supports up to a maximum of 100. If the XUID is registered on the server you can discover and join friend sessions if the game supports it.
+Xbox 360 supports up to a maximum of 100 friends. If the XUID is registered on the server you can discover and join friend sessions if the game supports it.
 
 Navigate to `Netplay->Manager->Friends`
 
