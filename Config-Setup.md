@@ -8,10 +8,10 @@ Navigate to `Netplay->Settings` to configure netplay settings.
 
 ## Friends List
 
-This setting stores a list of friend XUIDs up to a maximum of 100. If the XUID is registered on the server you can discover and join friend sessions if the game supports it.
+Xbox 360 supports up to a maximum of 100. If the XUID is registered on the server you can discover and join friend sessions if the game supports it.
 
-```toml
-friends_xuids = "0009XXXXXXXXXXXX, 0009XXXXXXXXXXXX"
-```
+Navigate to `Netplay->Manager->Friends`
+
+<img width="701" height="539" alt="image" src="https://github.com/user-attachments/assets/fd6e3d33-04cc-4945-bcb1-f667f772d65e" />
 
 ##
