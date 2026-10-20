@@ -14,7 +14,7 @@ Due to the current implementation some parts of net-code is inaccurate and incom
 
 ### Normal Systemlink
 
-Systemlink games are confirmed working without a server will be noted in the netplay compatibility page. These games should work out of the box in a LAN environment.
+Systemlink games are confirmed working without a server will be noted in the [netplay compatibility list](https://xenia-netplay-2a0298c0e3f4.herokuapp.com/compatibility.html). These games should work out of the box in a LAN environment.
 
 ---
 
