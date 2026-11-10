@@ -1,7 +1,7 @@
 ## [Home](https://github.com/AdrianCassar/xenia-canary/wiki)
 
 ## General
-* [Netplay Compatibility](https://xenia-netplay-2a0298c0e3f4.herokuapp.com/compatibility.html)
+* [Netplay Compatibility](https://xenia-netplay-2a0298c0e3f4.herokuapp.com/compatibility)
 * [Testing Procedure](https://github.com/AdrianCassar/xenia-canary/wiki/Testing-Procedure)
 * [Config Setup](https://github.com/AdrianCassar/xenia-canary/wiki/Config-Setup)
 * [Systemlink](https://github.com/AdrianCassar/xenia-canary/wiki/Systemlink)
